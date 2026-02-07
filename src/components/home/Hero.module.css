@@ -1,0 +1,145 @@
+.hero {
+    background-color: var(--background);
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.heroContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.title {
+    font-size: 4rem;
+    line-height: 1.1;
+    color: var(--foreground);
+    margin-bottom: 1.5rem;
+}
+
+.highlight {
+    color: var(--primary);
+    font-style: italic;
+}
+
+.description {
+    font-size: 1.2rem;
+    color: var(--foreground);
+    opacity: 0.8;
+    margin-bottom: 2.5rem;
+    max-width: 500px;
+}
+
+.cta {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.secondaryBtn {
+    font-weight: 600;
+    color: var(--foreground);
+    padding: 12px 24px;
+    border: 2px solid var(--primary);
+    border-radius: var(--border-radius);
+}
+
+.secondaryBtn:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.imageWrapper {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.mainImage {
+    width: 500px;
+    height: 600px;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.1);
+    transform: rotate(3deg);
+    transition: var(--transition);
+}
+
+.mainImage:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.img {
+    transition: var(--transition);
+}
+
+.floatingCard {
+    position: absolute;
+    bottom: 40px;
+    left: -40px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    max-width: 250px;
+}
+
+.tagLine {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.floatingCard h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+    line-height: 1.2;
+}
+
+@media (max-width: 992px) {
+    .heroContainer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 80px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .cta {
+        justify-content: center;
+    }
+
+    .imageWrapper {
+        justify-content: center;
+    }
+
+    .title {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 60px 0;
+    }
+
+    .mainImage {
+        width: 100%;
+        height: 400px;
+    }
+
+    .floatingCard {
+        left: 20px;
+        bottom: -20px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,130 @@
+.menuPage {
+    background-color: var(--background);
+}
+
+.heroSection {
+    background-color: var(--foreground);
+    color: var(--white);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.pageTitle {
+    font-size: 3rem;
+    margin-bottom: 5px;
+    color: var(--secondary);
+}
+
+.pageSubtitle {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.menuGrid {
+    columns: 3 350px;
+    column-gap: 30px;
+    width: 100%;
+}
+
+.categoryCard {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid var(--primary);
+    break-inside: avoid;
+    margin-bottom: 30px;
+    display: inline-block;
+    width: 100%;
+}
+
+.categoryName {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--primary);
+    text-align: center;
+}
+
+.itemList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menuItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.itemMain {
+    display: flex;
+    flex: 1;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.itemName {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.itemSeparator {
+    flex: 1;
+    border-bottom: 1px dotted var(--gray);
+    opacity: 0.3;
+}
+
+.itemPrice {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.addBtn {
+    background: var(--background);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.addBtn:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.minimumOrder {
+    background-color: var(--secondary);
+    color: var(--foreground);
+    padding: 15px 0;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 992px) {
+    .menuGrid {
+        columns: 2 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menuGrid {
+        columns: 1;
+        column-gap: 0;
+    }
+
+    .pageTitle {
+        font-size: 2.2rem;
+    }
+
+    .heroSection {
+        padding: 40px 0;
+    }
+}
